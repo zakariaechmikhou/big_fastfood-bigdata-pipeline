@@ -1,0 +1,14 @@
+# jars telecharges par docker/spark/download-jars.sh (trop gros pour Git)
+docker/spark/jars/
+
+# donnees generees
+data/*.jsonl
+
+# sujet du projet (document de l'enseignant)
+Projet_EcosystemeBigData2.pdf
+
+# divers
+__MACOSX/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/

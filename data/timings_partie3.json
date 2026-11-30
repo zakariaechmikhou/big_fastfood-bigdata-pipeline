@@ -1,0 +1,9 @@
+{
+ "rdd_s": 0.7,
+ "dataframe_s": 0.278,
+ "sql_s": 0.213,
+ "udf_s": 0.454,
+ "when_otherwise_s": 0.123,
+ "broadcast_join_s": 0.399,
+ "sort_merge_join_s": 0.431
+}
